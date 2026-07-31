@@ -1,0 +1,8 @@
+[
+  {
+    "date": "2026-07-27 21:48:55",
+    "player_move": "rock",
+    "computer_move": "scissors",
+    "winner": "player"
+  }
+]

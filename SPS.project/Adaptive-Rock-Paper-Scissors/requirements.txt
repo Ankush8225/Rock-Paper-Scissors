@@ -1,0 +1,9 @@
+# Adaptive Rock Paper Scissors AI
+# ================================
+# This project uses ONLY Python Standard Libraries.
+# No external packages are required.
+#
+# To run:
+#     python main.py
+#
+# Python 3.10+ recommended.
